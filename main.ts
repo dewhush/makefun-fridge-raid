@@ -21,7 +21,7 @@ Steps:
 5. Push it aside, toast the bread in the same pan, 1 min per side.
 6. Bowl it up, swirl the yogurt on top, extra pepper. Eat now.
 
-Tip: keep stirring for soft, silky eggs. Hot sauce or soy sauce if you have it.
+Tip: keep stirring for soft, silky eggs — never let them brown. Hot sauce or soy sauce if you have it.
 
 Protein: ~40g per serving. Cost: ~$4. One pan, zero washing-up drama.`;
 
