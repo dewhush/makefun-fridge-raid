@@ -23,7 +23,9 @@ Steps:
 
 Tip: keep stirring for soft, silky eggs — never let them brown. Hot sauce or soy sauce if you have it.
 
-Protein: ~40g per serving. Cost: ~$4. One pan, zero washing-up drama.`;
+Protein: ~40g per serving. Cost: ~$4. One pan, zero washing-up drama.
+
+Swap: no yogurt? Use milk + a squeeze of lemon. Leftovers keep 2 days in the fridge.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", recipe, "utf8");
